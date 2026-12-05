@@ -1,0 +1,10 @@
+# GitHub holds only the slide PDFs and the Colab lab notebooks.
+*
+!*/
+!.gitignore
+!README.md
+!T*/T*.pdf
+!labs/*.ipynb
+labs/src/
+common/
+T*/figures/
