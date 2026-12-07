@@ -1,6 +1,6 @@
 # Spatial Statistics Workshop — ISI Delhi Centre, 7–11 December 2026
 
-Lectures and hands-on labs by **Rishikesh Yadav** (IIT Mandi).
+Lectures and hands-on labs by **Rishikesh Yadav** (IIT Mandi). Full workshop programme: [one-page schedule](schedule/Workshop-Schedule.pdf).
 
 | Topic | Session | Slides | Lab (Google Colab) |
 |---|---|---|---|
